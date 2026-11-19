@@ -260,6 +260,7 @@ main a {
 
 .preis-block img {
     max-width: 240px;
+    max-height: 240px;
     height: auto;
     flex-shrink: 0;
 }
